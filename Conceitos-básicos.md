@@ -5,6 +5,11 @@
   * dois resultados : (35+16) == (40+11) **[É IGUAL A?]**
   * a mistura de valores e resultados tá valendo também : 34 >= (6*5) ? **[É MAIOR OU IGUAL A?]**
 
+* E o resultado desta expressão é sempre um valor lógido verdadeiro (**TRUE**) ou falso (**FALSE**);
+  * 21 > 22 = **FALSE**
+  * 33 == (20 + 13) = **TRUE**
+  * (3 * 50) >= 105 = **TRUE**
+
 > A comparação é feita lendo-se da esquerda para a direita
 
 | Operação   | Significado                  |
@@ -36,5 +41,8 @@
 
 # Misturando tudo
 
-* (10 == 11) AND (1 < 2)
+| Operação 1  |Operador| Operação 2 |RESULTADO |
+|-------------|--------|------------|----------|
+| (10 == 11)  | AND    | (1 < 2)    |          |
+| FALSE       |        | TRUE       | FALSE    |
 
