@@ -4,7 +4,7 @@
 <details>
   <summary><b>Por onde começo</b></summary>
 
-* [Meu código mais básico](https://github.com/rbuhler/codigobasico/wiki/MEU-CÓDIGO-MAIS-BÁSICO)
+* [Conceitos básicoS](https://github.com/rbuhler/codigobasico/wiki/Conceitos-básicos)
 
 </details><details>
   <summary><b>Item 2</b></summary>
