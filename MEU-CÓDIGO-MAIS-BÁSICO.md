@@ -1,4 +1,4 @@
-# MEU CÓDIGO MAIS BÁSICO
+# CONCEITOS
 ## Conceito de comparação
 
 * Uma comparação pode ser feita entre:
