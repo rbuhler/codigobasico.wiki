@@ -2,7 +2,8 @@
 ## [Capa do treinamento](https://github.com/rbuhler/codigobasico)
 
 <details>
-  <summary><b>Códigos básicos e exemplos</b></summary>
+  <summary><b>Início</b></summary>
+  [Por onde começo](https://github.com/rbuhler/codigobasico/wiki/Por-onde-começo)
 
 </details><details>
   <summary><b>Item 2</b></summary>
