@@ -1,5 +1,4 @@
-# CONCEITOS
-## Conceito de comparação
+# COMPARAÇÃO
 
 * Uma comparação pode ser feita entre:
   * dois valores-> 10 **[É MAIOR DO QUE]** 9 ?
@@ -15,8 +14,8 @@
 | >          | Maior do que...              |
 | >=         | Maior **OU** igual do que ...|
 
-## Imprimindo o resultado no console (tela)
+# Imprimindo o resultado no console (tela)
 
-## Testando condições
+# Testando condições
 
-## Misturando tudo
+# Misturando tudo
