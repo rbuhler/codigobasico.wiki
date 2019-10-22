@@ -7,6 +7,6 @@
 * [Conceitos básicos](https://github.com/rbuhler/codigobasico/wiki/Conceitos-básicos)
 
 </details><details>
-  <summary><b>Item 2</b></summary>
+  <summary><b>Como eu aplico tudo isso?</b></summary>
 
 </details>
