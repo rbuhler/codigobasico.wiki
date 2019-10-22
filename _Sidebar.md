@@ -2,7 +2,7 @@
 ## [Capa do treinamento](https://github.com/rbuhler/codigobasico)
 
 <details>
-  <summary><b>Por onde começo</b></summary>
+  <summary><b>Por onde começo?</b></summary>
 
 * [Conceitos básicos](https://github.com/rbuhler/codigobasico/wiki/Conceitos-básicos)
 
