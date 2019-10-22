@@ -3,7 +3,7 @@
 * Uma comparação pode ser feita entre:
   * dois valores : 10 > 9 **[É MAIOR DO QUE?]**
   * dois resultados : (35+16) == (40+11) **[É IGUAL A?]**
-  * a mistura de valores e resultados tá valendo também : 34 >= (6*5) ? **[É MAIOR OU IGUAL A?]**
+  * valores e resultados tá valendo também : 34 >= (6*5) ? **[É MAIOR OU IGUAL A?]**
 
 * E o resultado desta expressão é sempre um valor lógido verdadeiro (**TRUE**) ou falso (**FALSE**);
   * 21 > 22 = **FALSE**
