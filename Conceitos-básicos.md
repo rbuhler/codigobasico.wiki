@@ -41,12 +41,12 @@
 
 # Misturando tudo
 
-| Operação 1    |Operador| Operação 2 |RESULTADO |
-|---------------|--------|------------|----------|
-| (10 == 11)    | AND    | (1 < 2)    |          |
-| FALSE         |        | TRUE       | FALSE    |
-| (6*4) < (5*5) | OR     | 3 != 6     |          |
-| TRUE          |        | FALSE      | TRUE     |
-|               | NOT    | 1 == 2     |          |
-|               |        | FALSE      | TRUE     |
+| Operação 1      |Operador| Operação 2 |RESULTADO |
+|-----------------|--------|------------|----------|
+| (10 == 11)      | AND    | (1 < 2)    |          |
+| FALSE           | AND    | TRUE       | FALSE    |
+| (6\*4) < (5\*5) | OR     | 3 != 6     |          |
+| TRUE            | OR     | FALSE      | TRUE     |
+|                 | NOT    | 1 == 2     |          |
+|                 | NOT    | FALSE      | TRUE     |
 
