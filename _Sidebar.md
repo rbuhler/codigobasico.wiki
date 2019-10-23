@@ -9,4 +9,6 @@
 </details><details>
   <summary><b>Tá e o que eu faço com isso?</b></summary>
 
+* [Teste de condições](https://github.com/rbuhler/codigobasico/wiki/Teste-de-condições)
+
 </details>
