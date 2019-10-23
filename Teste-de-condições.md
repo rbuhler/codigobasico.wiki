@@ -26,7 +26,10 @@ while cont < max :
 # Expressão de teste **FOR**
 ````
 lista = [1,2,3,4,5]
+cont = 0
 for cont in lista : 
   ação_1
+  ação_2
+  cont =+ 1
 
 ````
