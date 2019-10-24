@@ -16,7 +16,7 @@
 |------------|------------------------------|
 | <          | Menor do que...              |
 | <=         | Menor **OU** igual...        |
-| >          | Maior do que...              |
+| \>         | Maior do que...              |
 | >=         | Maior **OU** igual ...       |   
 | ==         | Igual a ...                  |
 | !=         | Diferente de ...             |
