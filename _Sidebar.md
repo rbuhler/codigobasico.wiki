@@ -1,4 +1,4 @@
-# [HOME](https://github.com/rbuhler/codigobasico/wiki)
+# [SEJA BEM VINDO](https://github.com/rbuhler/codigobasico/wiki)
 ## [Capa do treinamento](https://github.com/rbuhler/codigobasico)
 
 <details>
