@@ -1,4 +1,4 @@
-# [SEJAS BEM VINDO](https://github.com/rbuhler/codigobasico/wiki/SEJAS-BEM-VINDO)
+# [HOME](https://github.com/rbuhler/codigobasico/wiki/SEJAS-BEM-VINDO)
 ## [Exemplos de código](https://github.com/rbuhler/codigobasico)
 
 <details>
