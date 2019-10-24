@@ -1,4 +1,4 @@
-# [SEJA BEM VINDO](https://github.com/rbuhler/codigobasico/wiki)
+# [SEJAS BEM VINDO](https://github.com/rbuhler/codigobasico/wiki/SEJAS-BEM-VINDO)
 ## [Capa do treinamento](https://github.com/rbuhler/codigobasico)
 
 <details>
