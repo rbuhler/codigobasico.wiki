@@ -1,5 +1,5 @@
 # [SEJAS BEM VINDO](https://github.com/rbuhler/codigobasico/wiki/SEJAS-BEM-VINDO)
-## [Capa do treinamento](https://github.com/rbuhler/codigobasico)
+## [Exemplos de código](https://github.com/rbuhler/codigobasico)
 
 <details>
   <summary><b>Por onde começo?</b></summary>
