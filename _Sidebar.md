@@ -11,4 +11,9 @@
 
 * [Teste de condições](https://github.com/rbuhler/codigobasico/wiki/Teste-de-condições)
 
+</details><details>
+  <summary><b>Indo um pouco além.</b></summary>
+
+* [Teste de condições](https://github.com/rbuhler/codigobasico/wiki/Objetos)
+
 </details>
