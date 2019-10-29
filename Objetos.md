@@ -10,8 +10,7 @@
 Isso significa que o código tem apenas uma única responsabildiade de pode facilmente ser reutilizado. 
 
 ## Metodologias
-* Desenvolvimento Estruturado
-
+### Desenvolvimento Estruturado
 O desenvolvimento **Estruturado** consiste em pensar na solução de forma "estruturada".
 Isso quer dizer pensar no desenvolvimento como um conjunto de funções executadas em cascada de forma sequencial.
 
@@ -29,7 +28,7 @@ Isso quer dizer pensar no desenvolvimento como um conjunto de funções executad
   
 * Ao final esta metodologia tende a gerar código **_pouco coeso e altamente acoplado_**.
 
-* Desenvolvimento Orientado a Objetos
+### Desenvolvimento Orientado a Objetos
 O desenvolvimento **_Orientado a Objetos_** consiste, como o nome sugere, em fazer uso do conceito de objetos para o desenvolvimento.
 
 **Exemplo:**
