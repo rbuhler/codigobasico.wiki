@@ -8,7 +8,7 @@
 * E o resultado desta expressão é sempre um valor lógido verdadeiro (**TRUE**) ou falso (**FALSE**);
   * 21 > 22 = **FALSE**
   * 33 == (20 + 13) = **TRUE**
-  * (3 * 50) >= 105 = **TRUE**
+  * (3 * 50) >= 150 = **TRUE**
 
 > A comparação é feita lendo-se da esquerda para a direita
 
