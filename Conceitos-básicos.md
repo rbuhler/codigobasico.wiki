@@ -26,18 +26,18 @@
 # OPERADORES LÓGICOS
 ## AND, OR e NOT
 
+* operação_X **AND** operação_Y
 > O resultado da expressão é verdadeira (**TRUE**) se ambos os resultados das operações forem verdadeiros (**TRUE**).
 > Para qualquer outro resultado a expressão é falsa (**FALSE**);
-* operação_X **AND** operação_Y
 
+* operação_X **OR** operação_y
 > O reultado da expressão é **TRUE** se ao menos um dos resultados das operações for **TRUE**.
 > Se ambas operações forem **TRUE** o resultado é **TRUE**.
 > Se ambas operações forem **FALSE** o resultado é **FALSE**.
-* operação_X **OR** operação_y
 
+* **NOT** operação_y
 > A expressão **NOT** inverte o resultado.
 > Se o resultado da operação for **TRUE** então o resultado da expressão é **FALSE**
-* **NOT** operação_y
 
 # Misturando tudo
 
