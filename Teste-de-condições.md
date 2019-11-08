@@ -1,5 +1,5 @@
 # Estruturas de teste
-A partir do momento em que as operações básicas foram assimiladas chega o momento de fazer uso detas em operações um pouco mais complexas. Para isso temos as estruturas abaixo:
+A partir do momento em que as operações básicas foram assimiladas chega o momento de fazer uso destas em operações um pouco mais complexas. Para isso temos as estruturas abaixo:
 
 # Estrutura de teste **IF**
 Nesta estrutura é feito um teste por um resultado verdadeiro (TRUE) para que uma ação ou uma lista de ações sejam executadas. 
